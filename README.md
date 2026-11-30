@@ -1,9 +1,3 @@
-Here is a clean, recruiter-ready README.md tailored to the exact code, metrics,
-and results from your notebook.
-
-On GitHub, open your nba-player-efficiency-eda repo → click the pencil icon (✏️)
-on README.md → replace everything with this → click Commit changes:
-
 # NBA Player Scoring & Efficiency EDA (2025–26 Season)
 
 An Exploratory Data Analysis (EDA) of **2025–26 NBA per-game player statistics** built in Google Colab using **Python (Pandas, Matplotlib)**. This project cleans raw NBA stats, calculates player scoring and playmaking efficiency metrics, and visualizes key performance trends across 350 rotation players.
