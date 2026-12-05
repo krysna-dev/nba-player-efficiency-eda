@@ -1,4 +1,4 @@
-# NBA Player Scoring & Efficiency EDA (2025–26 Season)
+## NBA Player Scoring & Efficiency EDA (2025–26 Season)
 
 An Exploratory Data Analysis (EDA) of **2025–26 NBA per-game player statistics** built in Google Colab using **Python (Pandas, Matplotlib)**. This project cleans raw NBA stats, calculates player scoring and playmaking efficiency metrics, and visualizes key performance trends across 350 rotation players.
 
