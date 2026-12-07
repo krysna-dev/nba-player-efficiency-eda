@@ -46,6 +46,3 @@ All charts can be viewed directly inside [`NBA_Player_Efficiency_EDA.ipynb`](./N
 - `nba_2026_stats.csv` — 2025–26 NBA per-game player statistics dataset
 - `README.md` — Project documentation and key findings
 
-(Tip: Glance at your Chart 3 in Colab—if Centers C had the tallest bar, you can
-add - **Centers (C)** led all positions in average True Shooting % due to
-higher-percentage shots near the rim. right under bullet #3!)
